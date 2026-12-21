@@ -4,8 +4,8 @@
 
 I used USDA hog and corn data from 2016 to 2026 to answer this question. I cleaned the data in Excel and built three Tableau dashboards that tell the story in order: where hogs are raised, what happened to supply and prices, and what it means for farm profit.
 
-**Tools:** Microsoft Excel (data cleaning and preparation), Tableau (dashboards)
-**Data:** USDA National Agricultural Statistics Service (NASS) Quick Stats, 2016 to 2026
+**Tools:** Microsoft Excel (data cleaning and preparation), Tableau (dashboards)  
+**Data:** USDA National Agricultural Statistics Service (NASS) Quick Stats, 2016 to 2026  
 **Audience:** pork producers, farm lenders and agricultural planners
 
 ---
