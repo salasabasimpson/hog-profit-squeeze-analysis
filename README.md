@@ -6,7 +6,8 @@ I used USDA hog and corn data from 2016 to 2026 to answer this question. I clean
 
 **Tools:** Microsoft Excel (data cleaning and preparation), Tableau (dashboards)  
 **Data:** USDA National Agricultural Statistics Service (NASS) Quick Stats, 2016 to 2026  
-**Audience:** pork producers, farm lenders and agricultural planners
+**Audience:** pork producers, farm lenders and agricultural planners  
+**Project report:** [3-page summary (PDF)](docs/Hog_Profit_Squeeze_Project_Report.pdf)
 
 ---
 
@@ -71,7 +72,8 @@ I used a FIXED LOD expression for the state share so the U.S. total is calculate
 | [`data/raw/`](data/raw) | The 3 original USDA Quick Stats downloads (CSV) |
 | [`data/Hog_Profit_Squeeze_Data.xlsx`](data/Hog_Profit_Squeeze_Data.xlsx) | Raw and cleaned data: National_Annual, Monthly and State_Inventory tables |
 | [`tableau/Hog_Profit_Squeeze_Dashboards.twbx`](tableau/Hog_Profit_Squeeze_Dashboards.twbx) | Tableau packaged workbook with the 3 dashboards |
-| [`docs/Hog_Profit_Squeeze_Report.pdf`](docs/Hog_Profit_Squeeze_Report.pdf) | Full project report: data preparation, dashboards, findings and recommendations |
+| [`docs/Hog_Profit_Squeeze_Project_Report.pdf`](docs/Hog_Profit_Squeeze_Project_Report.pdf) | Project report (3 pages): why and how I chose the project, question, audience, data, analysis, findings and recommendations |
+| [`docs/Hog_Profit_Squeeze_Report.pdf`](docs/Hog_Profit_Squeeze_Report.pdf) | Detailed step-by-step report: every data preparation and dashboard step |
 | [`docs/Storyboard.pdf`](docs/Storyboard.pdf) | Storyboard |
 
 To view the dashboards, download the `.twbx` file and open it in Tableau Desktop or the free Tableau Reader.
